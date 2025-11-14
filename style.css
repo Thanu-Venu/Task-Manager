@@ -1,0 +1,120 @@
+/* Global Styles */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fc;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Container */
+#taskManagerContainer {
+    background: #ffffff;
+    width: 400px;
+    padding: 25px;
+    margin-top: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Input and Button */
+#taskInput {
+    width: 65%;
+    padding: 10px;
+    font-size: 15px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+#taskInput.highlight {
+    background-color: #fffbd1;
+}
+
+#addTask {
+    padding: 10px 15px;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    margin-left: 5px;
+}
+
+#addTask:hover {
+    background-color: #45a049;
+}
+
+/* Task List */
+#taskList {
+    list-style: none;
+    margin-top: 20px;
+    padding: 0;
+}
+
+#taskList li {
+    background: #fafafa;
+    margin-bottom: 10px;
+    padding: 12px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-left: 4px solid #4CAF50;
+    border-radius: 6px;
+    transition: background 0.2s ease;
+}
+
+#taskList li:hover {
+    background: #f0f0f0;
+}
+
+/* Task Text */
+.taskText {
+    flex: 1;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Edit & Remove Buttons */
+.editButton, .removeButton {
+    font-size: 14px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-left: 8px;
+}
+
+.editButton {
+    color: #0066ff;
+    cursor: pointer;
+}
+
+.editButton:hover {
+    background: rgba(0, 102, 255, 0.1);
+}
+
+.removeButton {
+    color: red;
+    cursor: pointer;
+}
+
+.removeButton:hover {
+    background: rgba(255, 0, 0, 0.1);
+}

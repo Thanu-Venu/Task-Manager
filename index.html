@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <style>
+        .highlight{
+            background-color: lightyellow;
+        }
+
+        .completed{
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        .removeButton{
+            color: red;
+            cursor: pointer;
+        }
+
+        .editButton{
+            color: blue;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="taskManagerContainer">
+    <h1>Task Manager</h1>
+    <input type="text" placeholder="Enter a Task" id="taskInput">
+    <button id="addTask">Add Task</button>
+    <ul id="taskList">
+        <!-- Task items will go here -->
+    </ul>
+    </div>
+    <script src="./script.js"></script>
+
+</body>
+</html>
